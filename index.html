@@ -8,37 +8,45 @@
   <title>虹焰 Neonflare</title>
   <link rel="icon" href="img/logo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
+  <script src="i18n.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#home" aria-label="虹焰 Neonflare 主页"><img src="img/logo.png" alt=""><span>虹焰 <span class="brand-en">Neonflare</span></span></a>
-    <nav aria-label="主导航">
-      <a href="#home" data-page="home" aria-current="page">主页</a>
-      <button type="button" data-unavailable>产品</button>
-      <button type="button" data-unavailable>支持中心</button>
-      <a href="#contact" data-page="contact">联系我们</a>
+    <a class="brand" href="#home" data-i18n-aria="brandLabel" aria-label="虹焰 Neonflare 主页"><img src="img/logo.png" alt=""><span>虹焰 <span class="brand-en">Neonflare</span></span></a>
+    <nav data-i18n-aria="navLabel" aria-label="主导航">
+      <a href="#home" data-i18n="home" data-page="home" aria-current="page">主页</a>
+      <button type="button" data-unavailable data-i18n="products">产品</button>
+      <button type="button" data-unavailable data-i18n="support">支持中心</button>
+      <a href="#contact" data-i18n="contact" data-page="contact">联系我们</a>
     </nav>
+    <select id="language" aria-label="语言 / Language"><option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="en">English</option><option value="ru">Русский</option></select>
   </header>
   <main>
     <section id="home" class="page home" aria-labelledby="home-title">
       <div class="intro">
-        <h1 id="home-title">正在开工。</h1>
-        <p class="lead">这里暂时什么也没有。</p>
-        <p class="description">我们是虹焰 Neonflare，来自中国的音频团队<br>我们想做超级便宜大碗的音源硬件，我们来得很急，连公司都没注册。</p>
+        <h1 id="home-title" data-i18n="heading">正在开工。</h1>
+        <p class="lead" data-i18n="lead">这里暂时什么也没有。</p>
+        <p class="description"><span data-i18n="intro">我们是虹焰 Neonflare，来自中国的音频团队</span><br><span data-i18n="description">我们想做超级便宜大碗的音源硬件，我们来得很急，连公司都没注册。</span></p>
       </div>
-      <div class="artwork"><img class="worker" src="img/work.png" alt="工人正在施工"></div>
+      <div class="artwork"><img class="worker" src="img/work.png" data-i18n-alt="workerAlt" alt="工人正在施工"></div>
     </section>
     <section id="contact" class="page contact" aria-labelledby="contact-title" hidden>
-      <h1 id="contact-title" tabindex="-1">联系我们</h1>
+      <h1 id="contact-title" data-i18n="contact" tabindex="-1">联系我们</h1>
       <dl class="contact-list">
-        <div><dt>联系邮箱</dt><dd>暂不可用</dd></div>
-        <div><dt>联系电话</dt><dd>暂不可用</dd></div>
-        <div><dt>联系 QQ</dt><dd>3888165101</dd></div>
+        <div><dt data-i18n="email">联系邮箱</dt><dd data-i18n="unavailable">暂不可用</dd></div>
+        <div><dt data-i18n="phone">联系电话</dt><dd data-i18n="unavailable">暂不可用</dd></div>
+        <div><dt data-i18n="qq">联系 QQ</dt><dd>3888165101</dd></div>
       </dl>
     </section>
   </main>
-  <footer>© <span id="year">2026</span> 虹焰 Neonflare</footer>
-  <dialog id="unavailable-dialog" aria-labelledby="dialog-title"><form method="dialog"><h2 id="dialog-title">暂不可用</h2><button class="dialog-close">知道了</button></form></dialog>
+  <footer>© <span id="year">2026</span> 虹焰 Neonflare<button type="button" id="cookie-settings" data-i18n="cookieTitle">Cookie 设置</button></footer>
+  <dialog id="unavailable-dialog" aria-labelledby="dialog-title"><form method="dialog"><h2 id="dialog-title" data-i18n="unavailable">暂不可用</h2><button class="dialog-close" data-i18n="ok">知道了</button></form></dialog>
+  <dialog id="cookie-dialog" aria-labelledby="cookie-title" aria-describedby="cookie-description">
+    <h2 id="cookie-title" data-i18n="cookieTitle">Cookie 设置</h2>
+    <p id="cookie-description" data-i18n="cookieDescription">允许用 Cookie 记住语言吗？设置选择本身会被保存。</p>
+    <div class="cookie-actions"><button type="button" id="cookie-reject" data-i18n="reject">不允许</button><button type="button" id="cookie-accept" data-i18n="accept">允许</button></div>
+    <p id="cookie-error" role="status" hidden data-i18n="cookieError">浏览器未允许保存 Cookie，本次设置仅在当前页面有效。</p>
+  </dialog>
 </body>
 </html>

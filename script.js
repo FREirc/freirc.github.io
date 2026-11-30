@@ -28,7 +28,7 @@ async function showPage() {
     if (link.dataset.page === nextPage) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
-  document.title = nextPage === 'contact' ? '联系我们' : '虹焰 Neonflare';
+  window.updateLocalizedTitle();
   window.scrollTo({ top: 0, behavior: 'instant' });
   const heading = next.querySelector('h1');
   heading.setAttribute('tabindex', '-1');
