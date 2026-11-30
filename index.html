@@ -1,2 +1,44 @@
-<b>there is currently nothing here, it will be the official site of neonflare sounds</b>
-<b>but we will complete it soon</b>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="虹焰 Neonflare">
+  <meta name="theme-color" content="#000000">
+  <title>虹焰 Neonflare</title>
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="虹焰 Neonflare 主页"><img src="img/logo.png" alt=""><span>虹焰 <span class="brand-en">Neonflare</span></span></a>
+    <nav aria-label="主导航">
+      <a href="#home" data-page="home" aria-current="page">主页</a>
+      <button type="button" data-unavailable>产品</button>
+      <button type="button" data-unavailable>支持中心</button>
+      <a href="#contact" data-page="contact">联系我们</a>
+    </nav>
+  </header>
+  <main>
+    <section id="home" class="page home" aria-labelledby="home-title">
+      <div class="intro">
+        <h1 id="home-title">正在开工。</h1>
+        <p class="lead">这里暂时什么也没有。</p>
+        <p class="description">我们是虹焰 Neonflare，来自中国的音频团队<br>我们想做超级便宜大碗的音源硬件，我们来得很急，连公司都没注册。</p>
+      </div>
+      <div class="artwork"><img class="worker" src="img/work.png" alt="工人正在施工"></div>
+    </section>
+    <section id="contact" class="page contact" aria-labelledby="contact-title" hidden>
+      <h1 id="contact-title" tabindex="-1">联系我们</h1>
+      <dl class="contact-list">
+        <div><dt>联系邮箱</dt><dd>暂不可用</dd></div>
+        <div><dt>联系电话</dt><dd>暂不可用</dd></div>
+        <div><dt>联系 QQ</dt><dd>3888165101</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer>© <span id="year">2026</span> 虹焰 Neonflare</footer>
+  <dialog id="unavailable-dialog" aria-labelledby="dialog-title"><form method="dialog"><h2 id="dialog-title">暂不可用</h2><button class="dialog-close">知道了</button></form></dialog>
+</body>
+</html>
